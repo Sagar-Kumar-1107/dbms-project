@@ -30,7 +30,7 @@ The project uses the **Chinook Database (PostgreSQL version)**, which includes:
 
 1. Install PostgreSQL  
 2. Import Chinook PostgreSQL database  
-3. Run queries from `solution.sql`
+3. Run queries from `query.sql`
 
 ## 📄 Notes
 
